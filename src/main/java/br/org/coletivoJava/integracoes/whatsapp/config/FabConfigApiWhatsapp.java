@@ -22,7 +22,8 @@ public enum FabConfigApiWhatsapp implements ItfFabConfigModulo {
     CODIGO_USUARIO,
     @InfoPropriedadeConfigRestIntegracao(tipoPropriedade = FabPropriedadeModuloIntegracaoOauth.SENHA)
     SEGREDO,
-    CHAVE_APP_ASSINATURA_MSG;
+    CHAVE_APP_ASSINATURA_MSG,
+    TELEFONE_MENSAGENS_TESTE;
 
     /**
      * https://api.galaxpay.com.br/v2, ou
